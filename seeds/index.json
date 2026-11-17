@@ -1,4 +1,12 @@
 {
-  "generatedAt": "2026-10-27T02:00:19Z",
-  "seeds": []
+  "generatedAt": "2026-11-17T04:00:13Z",
+  "seeds": [
+    {
+      "branchName": "seed_OS-27.3",
+      "sourceCommit": "df578fcd31a25b1a301599e30ef1e126a8f04448",
+      "sourceCommitDate": "2026-11-17T02:48:08Z",
+      "sourceCommitMessage": "Seed2",
+      "manifestUrl": "https://swankyshark.github.io/docfish-content/seeds/seed_OS-27.3/manifest.json"
+    }
+  ]
 }
