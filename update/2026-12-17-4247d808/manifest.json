@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-17T16:00:11Z",
+  "sourceCommit": "4247d8083a5d86f9e10df303ba5f60d7e5f48f3c",
+  "sourceCommitDate": "2026-12-17T15:49:31Z",
+  "sourceCommitMessage": "Release-v27.3",
+  "sourceBranch": "release",
+  "promotedAt": null,
+  "contentUrl": "https://swankyshark.github.io/docfish-content/update/2026-12-17-4247d808/content-20261217-1600.json",
+  "contentSize": 2770269,
+  "contentSHA256": "e50ff14234797813ecb29c790d792b801cb243f84b41c5712aee6e13ca5c0f76",
+  "schemaStatus": "breaking",
+  "requiredAppVersion": "1.0.0"
+}
